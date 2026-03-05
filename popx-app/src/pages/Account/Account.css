@@ -1,0 +1,137 @@
+.account-container {
+  padding: 20px;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.account-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.account-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.logout-btn {
+  padding: 8px 16px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: #ff3333;
+}
+
+.profile-card {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  background: #f8f9ff;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #e6e9ff;
+}
+
+.profile-avatar {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #6e8efb, #a777e3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+.profile-email {
+  color: #6e8efb;
+  font-size: 14px;
+  margin-bottom: 4px;
+  word-break: break-all;
+}
+
+.profile-phone,
+.profile-company,
+.profile-agency {
+  color: #666;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.profile-bio {
+  padding: 20px;
+  background: #f5f5f5;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.bio-text {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.account-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.home-btn {
+  flex: 1;
+  padding: 14px;
+  background: transparent;
+  color: #6e8efb;
+  border: 2px solid #6e8efb;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.home-btn:hover {
+  background: #6e8efb;
+  color: white;
+}
+
+.back-btn {
+  width: 100%;
+  padding: 14px;
+  background: #6e8efb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.back-btn:hover {
+  background: #5c7cfa;
+}
